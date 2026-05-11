@@ -1,0 +1,3 @@
+../Core/Librerias/PASO_PASO_DRIVER.c:16:6:PASO_Init	16	static
+../Core/Librerias/PASO_PASO_DRIVER.c:23:6:PASO_Interrupcion	16	static
+../Core/Librerias/PASO_PASO_DRIVER.c:154:6:PASO_Analisis	16	static

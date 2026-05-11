@@ -1,0 +1,4 @@
+../Core/Librerias/UARTRX.c:26:6:uartRX_it_idle_dma_init	24	static
+../Core/Librerias/UARTRX.c:38:7:uartRX_DMA_STOP	16	static
+../Core/Librerias/UARTRX.c:46:7:uartRX_DMA_Re_init	24	static
+../Core/Librerias/UARTRX.c:57:7:uartRX_INTERRUPT	16	static
